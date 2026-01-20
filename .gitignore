@@ -1,0 +1,17 @@
+# Large data folders (DO NOT upload)
+alphafold/
+experimental/
+results/
+logs/
+
+# PDB and CIF files
+*.pdb
+*.cif
+
+# Large output files
+*.csv
+
+# Temporary / system files
+*.log
+*.tmp
+__pycache__/
